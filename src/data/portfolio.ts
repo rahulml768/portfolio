@@ -545,6 +545,7 @@ export const skills = [
     group: "Frameworks & CMS",
     items: ["Node.js", "Express.js", "Next.js", "React.js", ".NET", "Socket.io", "jQuery", "WordPress"],
   },
+  { group: "Payments", items: ["Stripe", "Authorize.Net", "Payment gateways", "Metered billing"] },
   { group: "Architecture", items: ["Microservices", "System design"] },
   { group: "Cloud", items: ["AWS Lambda", "AWS EC2", "Cloudflare"] },
   { group: "Blockchain", items: ["Solidity", "Smart contracts", "Ethereum", "Ethers.js", "Web3"] },
