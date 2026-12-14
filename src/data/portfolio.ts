@@ -418,11 +418,11 @@ export const erp = {
     src: "/erp/onfinity.webp",
     alt: "Onfinity ERP website with the headline One ERP for the whole plant",
   },
-  tags: [".NET", "React.js", "Microservices", "System design"],
+  tags: [".NET", "React.js", "Microsoft Azure", "Microservices", "System design"],
   headline: "Four ERP modules, built from scratch.",
   reach: "Used across multiple countries, including Kuwait and Oman",
   intro:
-    "At Onfinity, then called Vienna Advantage, I built core modules of the ERP product from the ground up, covering people, field operations, money and customers, with .NET on the backend and React.js on the frontend.",
+    "At Onfinity, then called Vienna Advantage, I built core modules of the ERP product from the ground up, covering people, field operations, money and customers, with .NET on the backend, React.js on the frontend and everything running on Microsoft Azure.",
   featured: {
     name: "Service & Maintenance",
     image: {
@@ -531,7 +531,7 @@ export const experience = [
       "Improved server response time by 40% using optimized query algorithms.",
       "Integrated third-party APIs into existing applications.",
     ],
-    tags: [".NET", "React.js", "Query optimization", "Third-party APIs", "Google Maps API"],
+    tags: [".NET", "React.js", "Microsoft Azure", "Query optimization", "Third-party APIs", "Google Maps API"],
   },
 ];
 
