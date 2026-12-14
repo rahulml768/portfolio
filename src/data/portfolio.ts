@@ -557,6 +557,7 @@ export const skills = [
   { group: "Payments", items: ["Stripe", "Authorize.Net", "Payment gateways", "Metered billing"] },
   { group: "Architecture", items: ["Microservices", "System design"] },
   { group: "Cloud", items: ["AWS Lambda", "AWS EC2", "Microsoft Azure", "Cloudflare"] },
+  { group: "Microsoft & enterprise", items: ["Microsoft 365", "Microsoft Graph", "ServiceNow"] },
   { group: "Blockchain", items: ["Solidity", "Smart contracts", "Ethereum", "Ethers.js", "Web3"] },
   { group: "Databases", items: ["MongoDB", "SQL", "Mongoose"] },
   { group: "Tools", items: ["GitHub", "Postman", "CI/CD pipelines", "Elasticsearch"] },
