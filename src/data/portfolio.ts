@@ -45,7 +45,7 @@ export const profile = {
     { label: "Now", value: "Nucleo Analytics, Product team" },
     { label: "Core stack", value: "React, Next.js, Node.js, Python, RAG, LangChain" },
     { label: "Web3 stack", value: "Solidity, Ethereum, Ethers.js" },
-    { label: "Platform", value: "AWS Lambda, AWS EC2, Cloudflare, Apache Groovy" },
+    { label: "Platform", value: "AWS Lambda, AWS EC2, Azure, Cloudflare, Apache Groovy" },
     { label: "Focus", value: "AI engineering, microservices, system design" },
     { label: "Recognition", value: "Community Award, 0G APAC Hackathon" },
   ],
@@ -107,7 +107,7 @@ export const projects: Project[] = [
     hook: "Project management built for agencies: win the lead, run the work, send the invoice.",
     reach: "1,000+ users",
     summary:
-      "Project management built for agencies, with tasks, clients, team chat and reporting in one workspace, from the first lead to the final invoice.",
+      "AI project management built for agencies, with tasks, clients, team chat and reporting in one place, from the first lead to the final invoice. AI plans the project, draws the Gantt chart and can build the website.",
     problem:
       "Agencies run on separate tools that aren't integrated with each other, so tasks, client records, chat and reports end up scattered and nobody sees the whole picture.",
     thinking: [
@@ -122,7 +122,10 @@ export const projects: Project[] = [
     ],
     pointsLabel: "What I built",
     points: [
-      "AI task creation that generates subtasks, due dates and owner assignments.",
+      "AI task creation that generates subtasks, due dates and owner assignments, shown as a Gantt chart.",
+      "An AI builder that creates project plans and websites.",
+      "An MCP connector, so people can work with Canvas Client from Claude or ChatGPT.",
+      "Multiple workspaces and subscription billing.",
       "Workflow automation with reusable templates.",
       "Team chat, file sharing and @mentions alongside client records.",
       "Reports on performance, profitability and growth.",
@@ -137,6 +140,9 @@ export const projects: Project[] = [
       "Microservices",
       "System design",
       "AI task generation",
+      "AI builder",
+      "MCP",
+      "Multi-workspace",
       "Workflow automation",
     ],
     image: {
@@ -538,7 +544,10 @@ export const education = {
 export const skills = [
   {
     group: "AI",
-    items: ["AI engineering", "Agentic AI", "Context engineering", "RAG", "LangChain", "AI agents in Python"],
+    items: [
+      "AI engineering", "Agentic AI", "Context engineering", "RAG", "LangChain", "AI agents in Python",
+      "MCP servers", "Azure AI Foundry", "Copilot Studio",
+    ],
   },
   { group: "Languages", items: ["JavaScript", "TypeScript", "Python", "Apache Groovy", "HTML", "CSS"] },
   {
@@ -547,7 +556,7 @@ export const skills = [
   },
   { group: "Payments", items: ["Stripe", "Authorize.Net", "Payment gateways", "Metered billing"] },
   { group: "Architecture", items: ["Microservices", "System design"] },
-  { group: "Cloud", items: ["AWS Lambda", "AWS EC2", "Cloudflare"] },
+  { group: "Cloud", items: ["AWS Lambda", "AWS EC2", "Microsoft Azure", "Cloudflare"] },
   { group: "Blockchain", items: ["Solidity", "Smart contracts", "Ethereum", "Ethers.js", "Web3"] },
   { group: "Databases", items: ["MongoDB", "SQL", "Mongoose"] },
   { group: "Tools", items: ["GitHub", "Postman", "CI/CD pipelines", "Elasticsearch"] },
